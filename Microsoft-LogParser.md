@@ -13,4 +13,6 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Eventlog\Microsoft-Windows-
 
 I'm not sure if it's absolutely necessary but I also added an entry for the file location
 
+![Adding ForwardedEvents.evtx file to registry so that LogParser will see it](https://github.com/robertstrom/LogParser/blob/master/LogParser_AddingForwardedEventsLog.JPG)
+
 
