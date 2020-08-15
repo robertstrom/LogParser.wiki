@@ -22,3 +22,4 @@ Some LogParser Commands to query the **ForwardedEvents** Log
 
 [Exporting specific eventID's to CSV](https://github.com/robertstrom/LogParser/blob/master/export-specfic-eventIDs.txt)
 
+[Export multiple EventIDs to XML](https://github.com/robertstrom/LogParser/blob/master/export-multiple-EventIDs-toXML.txt)
