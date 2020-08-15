@@ -6,3 +6,5 @@
 
 [Using Log Parser to Query Event Log Data](https://www.sherweb.com/blog/cloud-server/using-log-parser-to-query-event-log-data/)
 
+[LOG PARSER TUTORIAL: LEARN TO PARSE MANY INPUT FORMATS](https://www.scalyr.com/blog/log-parser-tutorial/#:~:text=According%20to%20Microsoft%2C%20Log%20Parser,of%20your%20query%20can%20be)
+
