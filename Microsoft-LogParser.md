@@ -10,3 +10,7 @@ https://social.technet.microsoft.com/Forums/en-US/fdcba082-a281-4038-9931-0aebde
 I have created this key: 
 
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Eventlog\Microsoft-Windows-PrintService/Operational`
+
+I'm not sure if it's absolutely necessary but I also added an entry for the file location
+
+
