@@ -1,0 +1,12 @@
+# LogParser Tips and Tricks
+
+## Adding a Log File that Log Parser does not know about
+
+The information in this post solved my problem in accessing the **ForwardedEvents** log
+https://social.technet.microsoft.com/Forums/en-US/fdcba082-a281-4038-9931-0aebdec6e816/how-to-access-quotapplications-and-services-logsquot-with-logparser?forum=ITCG
+
+`Ok, I have found it. Logparser checks "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\eventlog" for event logs. When I created a key named "Microsoft-Windows-PrintService/Operational", I have succesfully reached this log.
+
+I have created this key: 
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Eventlog\Microsoft-Windows-PrintService/Operational`
