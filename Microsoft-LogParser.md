@@ -12,8 +12,7 @@ I have created this key:
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Eventlog\Microsoft-Windows-PrintService/Operational`
 
 
-Using the information from the post linked above I was able to add the **ForwardedEvents.evtx** log file to the registry to make the file available to Log Parser
-I'm not sure if it's absolutely necessary but I also added an entry for the file location
+Using the information from the post linked above I was able to add the **ForwardedEvents.evtx** log file to the registry to make the file available to Log Parser. I created a new registry key named **ForwardedEvents** and then created a **RegDWORD** named **File** and added the full path to the **ForwardedEvents.evtx** file. I'm not sure if it's absolutely necessary to add the RegDWORD with the file patch information but it made sense to me and it's working.
 
 ![Adding ForwardedEvents.evtx file to registry so that LogParser will see it](https://github.com/robertstrom/LogParser/blob/master/LogParser_AddingForwardedEventsLog.JPG)
 
