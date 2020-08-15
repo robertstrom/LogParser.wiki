@@ -18,6 +18,5 @@ Using the information from the post linked above I was able to add the **Forward
 
 Some LogParser Commands to query the **ForwardedEvents** Log
 
-## Exporting the entire log to CSV
-logparser.exe -i:EVT "SELECT TimeGenerated,EventID,EventType,EventTypeName,EventCategory,EventCategoryName,SourceName,Strings,ComputerName,SID,Message INTO c:\Working\ForwardedEvents-LogParser.csv  FROM ForwardedEvents WHERE TimeGenerated > '2019-01-01 00:00:00' ORDER BY TimeGenerated DESC" -o CSV`
+[## Exporting the entire log to CSV](https://github.com/robertstrom/LogParser/blob/master/extract-complete-eventlog.txt)
 
