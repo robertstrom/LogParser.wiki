@@ -18,5 +18,5 @@ Using the information from the post linked above I was able to add the **Forward
 
 Some LogParser Commands to query the **ForwardedEvents** Log
 
-[## Exporting the entire log to CSV](https://github.com/robertstrom/LogParser/blob/master/extract-complete-eventlog.txt)
+##[Exporting the entire log to CSV](https://github.com/robertstrom/LogParser/blob/master/extract-complete-eventlog.txt)
 
