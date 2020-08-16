@@ -10,6 +10,6 @@
 
 [LOG PARSER TUTORIAL: LEARN TO PARSE MANY INPUT FORMATS](https://www.scalyr.com/blog/log-parser-tutorial/#:~:text=According%20to%20Microsoft%2C%20Log%20Parser,of%20your%20query%20can%20be)
 
-[Putting LogParser to Use](https://www.itprotoday.com/strategy/putting-logparser-use)
+[Putting LogParser to Use](https://www.itprotoday.com/strategy/putting-logparser-use)\b
 SELECT clause FROM clause \[TO clause\] \[WHERE clause\] \[GROUP BY clause\] \[HAVING clause\] \[ORDER BY clause\]
 
