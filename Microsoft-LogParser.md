@@ -14,7 +14,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Eventlog\Microsoft-Windows-
 
 Using the information from the post linked above I was able to add the **ForwardedEvents.evtx** log file to the registry to make the file available to Log Parser. I created a new registry key named **ForwardedEvents** and then created a **RegDWORD** named **File** and added the full path to the **ForwardedEvents.evtx** file. I'm not sure if it's absolutely necessary to add the RegDWORD with the file patch information but it made sense to me and it's working.
 
-** PowerShell Commands to create the registry key and the value **
+## PowerShell Commands to create the registry key and the value
 
 `New-Item -Path HKLM:\SYSTEM\CurrentControlSet\Services\EventLog -Name ForwardedEvents`
 
